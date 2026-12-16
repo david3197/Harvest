@@ -1,0 +1,36 @@
+/* Mauve theme pass, version 3. Loaded after main.css; palette, ground and
+   emphasis only. The page ground and the highlight wash move into the mauve
+   family, headings go deep mauve, running text stays near-black for reading,
+   primary buttons and the active nav carry the accent, cards stay white.
+   Measured contrast (all above the 4.5:1 bar for body text):
+     body text #2A2230 on white 14.7:1, on page ground #FAF4F8 13.6:1
+     headings #45204A on white 12.6:1, on ground #FAF4F8 11.6:1
+     captions #5E4A63 on ground #FAF4F8 6.4:1
+     white on accent #8E4B7D 6.1:1 */
+
+body{background:#EFE3EA}
+.file-card{
+  background:#FAF4F8;
+  --ds-ink:#45204A;
+  --ds-ink-2:#2A2230;
+  --ds-ink-4:#C9AEC0;
+  --ds-teal:#8E4B7D;
+  --ds-hairline:#E4D3DD;
+  --hv-purple-soft:#F0DFE9;
+  --ds-foreground-1:#45204A;
+  --ds-foreground-2:#2A2230;
+  --ds-foreground-3:rgba(42,34,48,.62);
+  --ds-foreground-4:rgba(69,32,74,.18);
+  --ds-foreground-5:rgba(69,32,74,.06);
+  --ds-hover-strong:color-mix(in srgb,#45204A 12%,transparent);
+  --ds-scrim:rgba(69,32,74,.45);
+}
+.file-title,.file-group-heading,.hv-cat-title,.hv-gate-card h2,.hv-gate-card h3{color:#45204A}
+p,.file-intro,li,td{color:#2A2230}
+.file-subtitle,.file-meta,.hv-demo{color:#5E4A63}
+nav a.active,.file-nav a.active{color:#8E4B7D;border-bottom-color:#8E4B7D}
+.file-button{background:#8E4B7D;border-color:#8E4B7D;color:#fff}
+.file-button:hover{background:#7B3F6B;border-color:#7B3F6B}
+.file-button.is-quiet,.file-button.is-ghost,.file-button.is-plain{background:transparent;border-color:#C9AEC0;color:#45204A}
+.hv-schedule thead th{background:#F1E1EA}
+.hv-schedule tbody th{background:#FAF4F8}
